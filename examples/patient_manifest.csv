@@ -1,0 +1,3 @@
+patient_id,label,cohort,mri_dicom_dir,tumor_mask_path,lymph_node_mask_path,wsi_path,wsi_annotation_path,wsi_annotation_classes
+EXAMPLE_001,0,TRAIN,local/001/dicom,local/001/tumor.nii.gz,local/001/node.nii.gz,local/001/slide.ndpi,local/001/slide.geojson,Tumor;Stroma
+EXAMPLE_002,1,INTERNAL_VALIDATION,local/002/dicom,local/002/tumor.nii.gz,local/002/node.nii.gz,local/002/slide.ndpi,local/002/slide.geojson,Tumor;Stroma
